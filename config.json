@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "test": {
+    "features": { "ads": true, "iap": true, "chef_pass": false, "emergency_order": true, "farm": true, "idle": true },
+    "balance": { "customer_interval_start_s": 20, "customer_interval_s": 9, "interval_ramp_days": 40, "patience_s": 35, "tip_streak_max": 1.5, "tip_streak_step": 0.1, "bulk_discount": 0.15, "bulk_min_units": 10,
+                 "emergency_markup": 0.5, "rewarded_ads_per_day": 8, "price_adjust_max": 0.2, "unwashed_penalty": 0.34, "idle_cap_hours": 8, "service_seconds": 150 }
+  },
+  "store": {
+    "features": { "ads": false, "iap": false, "chef_pass": false, "emergency_order": true, "farm": false, "idle": false },
+    "balance": { "customer_interval_start_s": 20, "customer_interval_s": 9, "interval_ramp_days": 40, "patience_s": 35, "tip_streak_max": 1.5, "tip_streak_step": 0.1, "bulk_discount": 0.15, "bulk_min_units": 10,
+                 "emergency_markup": 0.5, "rewarded_ads_per_day": 8, "price_adjust_max": 0.2, "unwashed_penalty": 0.34, "idle_cap_hours": 8, "service_seconds": 150 }
+  }
+}
